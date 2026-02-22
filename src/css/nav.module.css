@@ -1,0 +1,24 @@
+nav{
+
+    display: flex;
+   justify-items:center ;
+   /* background-color: blue; */
+   /* font-family: ; */
+   gap: 50px;
+
+}
+a{
+    color: black;
+    font-weight: 600;
+    font-size: 20px;
+    text-decoration: none;
+}
+button{
+    height: 35px;
+    width: 80px;
+    font-weight:600 ;
+  
+    border: none;
+    background: rgba(255, 5, 5, 0.958);
+    border-radius: 2px;
+}

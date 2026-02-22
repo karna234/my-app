@@ -1,0 +1,11 @@
+.header{
+    display: flex;
+    /* justify-items: center; */
+    height: 10vh;
+    width: 100%;
+    gap: 280px;
+    align-items: center;
+    /* background-color: brown; */
+margin-bottom: 20px;
+    border-bottom: 4px solid black;
+}
